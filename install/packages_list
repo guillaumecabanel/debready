@@ -39,7 +39,7 @@ tmux
 tty-clock
 ufw
 unzip
-vim
+vim-gtk3
 vlc
 wl-clipboard
 xdg-utils

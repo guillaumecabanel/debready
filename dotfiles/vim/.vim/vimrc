@@ -162,10 +162,9 @@ augroup VimrcTheme
 augroup END
 
 " ── Clipboard ─────────────────────────────────────────────────────────────
-" This vim is built -clipboard/-xterm_clipboard, so "+y and "*y are no-ops.
-" wl-clipboard is native Wayland and always present here.
-xnoremap <silent> <leader>y y:call system('wl-copy', @")<CR>
-nnoremap <silent> <leader>Y :call system('wl-copy', join(getline(1, '$'), "\n"))<CR>
-nnoremap <silent> <leader>p :read !wl-paste --no-newline<CR>
+" vim-gtk3 is built +clipboard, so the unnamed register is the system
+" clipboard: y/d/p go through "+ with no prefix. It talks X11 via XWayland
+" ($DISPLAY), which mutter keeps in sync with the Wayland clipboard.
+set clipboard=unnamedplus
 
 nnoremap <silent> <leader><Space> :nohlsearch<CR>

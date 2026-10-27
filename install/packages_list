@@ -36,6 +36,7 @@ sqlite3
 starship
 stow
 tmux
+tty-clock
 ufw
 unzip
 vim

@@ -26,6 +26,7 @@ fi
 STEPS=(
   "packages:Installing packages"
   "ufw:Protecting against evil internet"
+  "unattended_upgrades:Enabling automatic security updates"
   "font:Installing Nerd Font"
   "locale:Setting up locale"
   "gnome_settings:Setting up Gnome"

@@ -37,6 +37,7 @@ STEPS=(
   "chrome:Installing Chrome"
   "firefox:Installing Firefox"
   "vscodium:Installing VSCodium"
+  "bitwarden:Installing Bitwarden (SSH agent)"
   "docker:Installing Docker"
   "postgres:Starting PostgreSQL"
   "redis:Starting Redis"

@@ -52,6 +52,7 @@ cd ~/.local/share/debready
 
 **Apps:**
 - Alacritty
+- Bitwarden (Flatpak), also the SSH agent: keys live in the vault
 - Chrome
 - Firefox (the default browser)
 - VSCodium (settings and extensions provisioned)

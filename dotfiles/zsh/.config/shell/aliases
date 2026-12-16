@@ -9,7 +9,7 @@ alias code='codium .'
 alias lg='lazygit'
 alias ld='lazydocker'
 
-alias up='sudo apt update && sudo apt upgrade -y && sudo apt autoremove && sudo apt autoclean'
+alias up='sudo apt update && sudo apt upgrade -y && sudo apt autoremove && sudo apt autoclean && sudo flatpak update -y'
 
 alias rc='rails console'
 alias cop='bundle exec rubocop'

@@ -44,6 +44,7 @@ STEPS=(
   "timescale:Starting TimescaleDB"
   "rails:Installing Rails"
   "python:Installing Python"
+  "printer:Setting up printer"
   "theme_switcher:Making things beautiful"
   "plymouth:Setting up boot splash"
   "autostart:Scheduling post reboot script"

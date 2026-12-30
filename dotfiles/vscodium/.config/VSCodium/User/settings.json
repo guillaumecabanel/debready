@@ -2,6 +2,7 @@
     "window.commandCenter": false,
     "workbench.browser.showInTitleBar": false,
     "workbench.layoutControl.enabled": false,
+    "editor.fontFamily": "'JetBrainsMono Nerd Font Zero', monospace",
     "editor.minimap.enabled": false,
     "workbench.activityBar.location": "hidden",
     "files.insertFinalNewline": true,

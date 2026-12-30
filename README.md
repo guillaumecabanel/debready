@@ -100,7 +100,7 @@ cd ~/.local/share/debready
 - Automatic suspend on battery power afer 20 minutes
 - Remove automatic suspend when plugged in
 - Disable hot corners
-- JetBrainsMono Nerd Font
+- JetBrainsMono Nerd Font (with a slashed zero)
 
 ## Troubleshoot
 ### Docker
